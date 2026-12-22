@@ -1,0 +1,122 @@
+{
+  "album": {
+    "title": "Alaska",
+    "subtitle": "월간 음악",
+    "cover": "",
+    "month": "2026-12"
+  },
+  "tracks": [
+    {
+      "id": 1,
+      "title": "The Strong North Wind",
+      "artist": "",
+      "duration": "0:43",
+      "file": "ALASKA/00. The strong North wind.mp3",
+      "cover": ""
+    },
+    {
+      "id": 2,
+      "title": "It'S Winter",
+      "artist": "",
+      "duration": "0:59",
+      "file": "ALASKA/01. It's winter.mp3",
+      "cover": ""
+    },
+    {
+      "id": 3,
+      "title": "4 Seasons And Winter",
+      "artist": "",
+      "duration": "1:27",
+      "file": "ALASKA/02. 4 seasons and winter.mp3",
+      "cover": ""
+    },
+    {
+      "id": 4,
+      "title": "ABC Hohoho",
+      "artist": "",
+      "duration": "1:52",
+      "file": "ALASKA/03. ABC hohoho.mp3",
+      "cover": ""
+    },
+    {
+      "id": 5,
+      "title": "Message From Santa",
+      "artist": "",
+      "duration": "1:01",
+      "file": "ALASKA/04. Message from Santa.mp3",
+      "cover": ""
+    },
+    {
+      "id": 6,
+      "title": "Rudolph Was In Trouble",
+      "artist": "",
+      "duration": "0:15",
+      "file": "ALASKA/05. Rudolph was in Trouble.mp3",
+      "cover": ""
+    },
+    {
+      "id": 7,
+      "title": "ICE Game",
+      "artist": "",
+      "duration": "0:46",
+      "file": "ALASKA/06. ICE Game.mp3",
+      "cover": ""
+    },
+    {
+      "id": 8,
+      "title": "BGM Pass Feliz Nabida.M4a",
+      "artist": "",
+      "duration": "2:36",
+      "file": "ALASKA/07. BGM Pass Feliz nabida.m4a",
+      "cover": ""
+    },
+    {
+      "id": 9,
+      "title": "Magnet Body.M4a",
+      "artist": "",
+      "duration": "1:15",
+      "file": "ALASKA/08. Magnet Body.m4a",
+      "cover": ""
+    },
+    {
+      "id": 10,
+      "title": "BGM. Jingle Bell",
+      "artist": "",
+      "duration": "2:31",
+      "file": "ALASKA/BGM. Jingle bell.mp3",
+      "cover": ""
+    },
+    {
+      "id": 11,
+      "title": "Move Your Body To The Right(Faster)",
+      "artist": "",
+      "duration": "1:27",
+      "file": "ALASKA/Move your body to the right(faster) .mp3",
+      "cover": ""
+    },
+    {
+      "id": 12,
+      "title": "Put On Your Jacket Hurry Up!",
+      "artist": "",
+      "duration": "2:07",
+      "file": "ALASKA/Put on your Jacket Hurry Up!.mp3",
+      "cover": ""
+    },
+    {
+      "id": 13,
+      "title": "Santa Is Coming To Town",
+      "artist": "",
+      "duration": "2:25",
+      "file": "ALASKA/Santa is Coming to town.mp3",
+      "cover": ""
+    },
+    {
+      "id": 14,
+      "title": "What Do You Want For Christmas",
+      "artist": "",
+      "duration": "2:27",
+      "file": "ALASKA/What Do You Want For Christmas.mp3",
+      "cover": ""
+    }
+  ]
+}
