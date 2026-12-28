@@ -539,7 +539,9 @@ const VIDEOS = {
   'florida':     [{ yt:'bVSQLcm6-Lc' }],
   'iowa':        [{ yt:'DpefOn7bWmo', label:'part', n:1 }, { yt:'xWxigtMcnFQ', label:'part', n:2 }, { yt:'kC08j5J0MkI', label:'part', n:3 }],
   'new-orleans': [{ yt:'Dl3TsaLf-u4', label:'vMain' }, { yt:'i7KtjTHx4vw', label:'vParent' }],
-  'houston':     [{ yt:'ioURBzu15Uk' }]
+  'houston':     [{ yt:'ioURBzu15Uk' }],
+  'minnesota':   [{ yt:'mmCTFWDX4vk' }],
+  'alaska':      [{ yt:'Py0WZNpq194' }]
 };
 let vIdx = 0;
 
@@ -696,39 +698,53 @@ const LESSONS = {
     ]
   },
   'minnesota': {
-    topic: { ko:'서바이벌 & 자연 — 없으면, 직접 만든다', en:'Survival & Nature — if we don\'t have it, we make it' },
+    topic: { ko:"나무꾼 잭과 비버의 사계절 워터스포츠 — 호수가 많아 할 것도 많은 미네소타", en:"Four-Season Water Sports with Lumberjack Jack & Beaver — many lakes, many things to do" },
     age: { ko:'5~7세', en:'Ages 5–7' },
     goals: {
-      ko:['미네소타의 자연과 동물을 안다.','전기·마트가 없는 상황에서 문제를 해결해 본다.','도구 → 음식 → 생존의 순서를 몸으로 이해한다.'],
-      en:['Meet Minnesota\'s nature and wildlife.','Solve problems with no electricity and no store.','Understand "tools → food → survival" through movement.']
+      ko:["미네소타가 호수가 많고 할 것이 많은 곳임을 안다.", "워터스포츠 다섯 가지를 영어로 말하고 몸으로 표현한다.", "소리와 단서로 아비새(Loon)를 추측하고 관찰한다.", "낚시와 하키 릴레이로 친구와 협동한다."],
+      en:["Learn that Minnesota has many lakes and many things to do.", "Say and act out five water sports.", "Guess and observe the loon from sounds and clues.", "Work together in fishing and hockey relays."]
     },
-    expr:['Hello, loon! Big moose!','No car. No train. No bus.','We stay here tonight. → Oh no!','No store! No electricity!','We need this!','Catch a fish! I got it!','Chop! Chop! Fire! Cook the fish!','We survived!'],
-    materials: { ko:'Loon·Beaver·Moose 카드, 교통·마트·전기·전자레인지 카드, 도구 카드(Axe·Stick·Rope), 자석 낚시 세트·낚싯대, 장작 모형, 모닥불 소품', en:'Loon, beaver & moose cards; car/train/bus, store, electricity & microwave cards; tool cards (axe, stick, rope); magnetic fishing set & rod; toy firewood; campfire prop' },
+    expr:["Hello! → Jack!", "Minnie, Minnie, Minnesota!", "Many, many things to do!", "Can you kayak? → Yes, I can!", "Row, row, row your boat!", "What's that sound?", "It's a loon!", "I got a fish!", "Pass the stick!", "Chop, chop! Swing, swing! Timber!"],
+    materials: { ko:"나무꾼 의상(체크 셔츠 · 모자), 도끼 모형(유아 수), 지프차 판넬, 비버 꼬리 · 비버 그림, Can you? 카드, 워터스포츠 카드 5종, 보트 2대, 사계절 바닥 · 카드, 아비새 단서 카드 6종 · 아비새 그림, 자석 낚싯대 · 물고기, 양동이 2개, 하키 스틱 2개 · 퍽 · 골대, 팀 표시 2종", en:"Lumberjack costume (plaid shirt, hat), toy axes (one per child), jeep panel, beaver tail & picture, Can you? card, 5 water-sport cards, 2 boats, four-season floor & cards, 6 loon clue cards & loon picture, magnetic rods & fish, 2 buckets, 2 hockey sticks, puck & goals, 2 team signs" },
     steps: [
-      { t:'Minnesota Wild Animals', min:5, ko:'Loon(주 새)·Beaver·Moose의 소리와 걸음을 흉내 내며 "Hello, loon!", "Big moose!"', en:'Copy the sounds and walks of the loon (state bird), beaver and moose: "Hello, loon!", "Big moose!"' },
-      { t:'No Road, No Train!', min:4, ko:'"No car. No train. No bus." → "We stay here tonight." "Oh no!"', en:'"No car. No train. No bus." → "We stay here tonight." "Oh no!"' },
-      { t:'No Store, No Electricity', min:4, ko:'마트·전기·전자레인지 카드로 "No store!", "No electricity!" 콜앤리스폰스.', en:'Call-and-response with store, electricity and microwave cards: "No store!", "No electricity!"' },
-      { t:'Find the Tools', min:4, ko:'Axe · Stick · Rope 카드를 보며 "We need this!" 생존은 도구부터.', en:'Axe, stick, rope: "We need this!" Survival starts with tools.' },
-      { t:'Fishing Time', min:4, ko:'자석 낚시로 물고기를 잡으며 "I got it!", "Fish!"', en:'Magnetic fishing: "I got it!", "Fish!"' },
-      { t:'Campfire Cooking', min:4, ko:'"Chop! Chop!" 장작 패기 → "Fire!" → "Cook the fish!" → 다 함께 "We survived!"', en:'"Chop! Chop!" → "Fire!" → "Cook the fish!" → all together: "We survived!"' }
-    ]
+      { t:"Hello, Jack!", min:4, ko:"오프닝 음악으로 자리에 앉으면 차 소리와 함께 나무꾼 잭이 도끼를 들고 등장한다. \"When I say hello, you say Jack!\" \"Hello!\" \"Jack!\" 숲에서 소리가 돌아오는 메아리처럼 따라 부른다. (♪ BGM Opening · Lumberjack Coming with the Car · Chop Chop · The Echo Song)", en:"Children settle in to the opening music, then Lumberjack Jack drives in with his axe. \"When I say hello, you say Jack!\" \"Hello!\" \"Jack!\" Sing back and forth like an echo in the forest. (♪ BGM Opening · Lumberjack Coming with the Car · Chop Chop · The Echo Song)" },
+      { t:"My Pet Beaver & Water Sports", min:4, ko:"납작한 꼬리로 누구인지 맞혀 보고 비버를 만난다. \"Can you kayak?\" \"Yes! I can!\" 카드를 보며 kayaking · water skiing · rowing · ice fishing · ice hockey를 동작으로 표현한다. (♪ Beaver Action)", en:"Guess who has the flat tail, then meet the beaver. \"Can you kayak?\" \"Yes! I can!\" Act out kayaking, water skiing, rowing, ice fishing and ice hockey with the cards. (♪ Beaver Action)" },
+      { t:"Row, Row, Row Your Boat", min:4, ko:"\"Minnie, Minnie, Minnesota! Many, many things to do!\" 여섯 명쯤씩 보트에 타고 사계절 바닥을 돈다. 봄 kayaking, 여름 water skiing, 가을 rowing, 겨울 ice hockey를 찾는다. (♪ Row Your Boat Faster)", en:"\"Minnie, Minnie, Minnesota! Many, many things to do!\" About six children ride each boat around the four-season floor: spring kayaking, summer water skiing, fall rowing, winter ice hockey. (♪ Row Your Boat Faster)" },
+      { t:"Who Are You? It's a Loon!", min:3, ko:"으스스한 울음소리를 듣고 \"What's that sound? Is it a wolf?\" 빨간 눈 · 흑백 무늬 · 발 · 잠수 · 먹이 · 아기 단서를 하나씩 보며 맞힌다. \"It's a loon!\" (♪ Loon Sound)", en:"Hear a spooky call: \"What's that sound? Is it a wolf?\" Reveal the clues one by one — red eyes, black and white, feet, diving, food, baby — and guess: \"It's a loon!\" (♪ Loon Sound)" },
+      { t:"Ice Fishing", min:4, ko:"아비새 팀과 비버 팀으로 나눈다. \"Three, two, one!\" 얼음 구멍에서 자석 낚싯대로 한 마리씩 잡아 양동이에 넣고 \"I got a fish!\" 몇 마리인지 함께 센다. (♪ Fishing Song)", en:"Split into the Loon team and the Beaver team. \"Three, two, one!\" Catch one fish each through the ice hole, drop it in the bucket — \"I got a fish!\" — and count them together. (♪ Fishing Song)" },
+      { t:"Ice Hockey Mission", min:3, ko:"스틱으로 퍽을 몰아 골대에 넣고 돌아와 \"Pass the stick!\" 다음 친구에게 넘긴다. 1분 음악 안에 팀 미션을 완성한다. (♪ Ice Hockey Mission 1 Minute)", en:"Dribble the puck, shoot at the net, come back and \"Pass the stick!\" to the next friend. Finish the team mission within the one-minute song. (♪ Ice Hockey Mission 1 Minute)" },
+      { t:"Chop, Chop, Timber!", min:3, ko:"\"I'm hungry! Let's grill the fish!\" 불을 피울 나무를 하러 간다. \"Chop, chop! Swing, swing!\" 하다가 \"Timber right! Timber left!\"에 반대쪽으로 피한다. 잭과 단체 사진을 찍고 \"Bye, Minnesota!\" (♪ Chop Chop)", en:"\"I'm hungry! Let's grill the fish!\" Chop wood for the fire: \"Chop, chop! Swing, swing!\" On \"Timber right! Timber left!\" dodge to the other side. Take a group photo with Jack: \"Bye, Minnesota!\" (♪ Chop Chop)" }
+    ],
+    notes: {
+      ko:["도끼 모형은 휘두르는 시늉만 하고 친구와 간격을 둬요.", "낚시할 때 가사가 헷갈리면 가사 없는 음악으로 바꿔 틀어요.", "하키 스틱은 바닥에 붙여서만 움직여요.", "아비새는 미네소타를 상징하는 주의 새이고 잠수를 아주 잘해요."],
+      en:["Only pretend to swing the toy axes and keep space between friends.", "If the lyrics distract during fishing, switch to music without words.", "Keep hockey sticks on the floor.", "The loon is Minnesota's state bird and an excellent diver."]
+    },
+    home: { ko:"집에서 \"Hello!\" \"Jack!\" 메아리 인사를 하고, 손가락을 펴며 워터스포츠 다섯 가지를 말해요. \"Red eyes? It can dive!\" 단서로 아비새 퀴즈를 내고 \"Chop, chop, Timber!\"로 행진해요.", en:"Play the \"Hello!\" \"Jack!\" echo greeting, count the five water sports on your fingers, give loon clues (\"Red eyes? It can dive!\") and march to \"Chop, chop, Timber!\"" }
   },
   'alaska': {
-    topic: { ko:'오로라, 자석 & 개썰매 모험', en:'Aurora, Magnets & Dog Sled Adventure' },
+    topic: { ko:"알래스카의 겨울 — 루돌프 구출 · 이글루 짓기 · 자석 놀이", en:"Winter in Alaska — Rescue Rudolph, Build an Igloo & Magnet Play" },
     age: { ko:'5~7세', en:'Ages 5–7' },
     goals: {
-      ko:['오로라 색깔을 관찰하고 영어로 말한다.','자석의 N극·S극과 밀고 당기는 성질을 탐색한다.','썰매 레이스와 배달 미션으로 협동과 성취감을 경험한다.'],
-      en:['Observe and name aurora colors.','Explore magnet poles and push vs. pull.','Feel teamwork and success in a sled race and delivery mission.']
+      ko:["사계절과 알래스카의 겨울을 영어로 말한다.", "북쪽과 남쪽, 북극곰과 펭귄을 구분하며 몸으로 표현한다.", "얼음 다리로 루돌프를 구하고 이누이트 친구에게 이글루를 지어 주며 협동한다.", "자석의 붙고 밀어내는 성질을 몸으로 느껴 본다."],
+      en:["Name the four seasons and talk about winter in Alaska.", "Tell north from south and polar bears from penguins through movement.", "Work together to rescue Rudolph on an ice bridge and build an igloo for an Inuit friend.", "Feel how magnets stick and push apart."]
     },
-    expr:['It\'s cold! What do we need?','Green! Blue! Purple!','Push or pull?','Ready, set, go!','Let\'s go dog sledding!','Let\'s deliver the presents!'],
-    materials: { ko:'겨울옷 카드(장갑·목도리·털모자·코트), 여행 가방, 오로라 색 천·조명, 색깔 카드, 자석 세트(N·S 표시)·클립, 허스키 썰매, 눈밭 매트, 선물 상자, 목적지 표지판', en:'Winter-clothes cards (gloves, scarf, hat, coat), suitcase, aurora fabric or lights, color cards, magnet set (N/S) & clips, husky sled, snow mat, present boxes, destination signs' },
+    expr:["Four seasons in a year!", "Winter! Very cold!", "North! South!", "What do you want for Christmas?", "I want to get a bicycle!", "You better watch out!", "The ice is melting!", "Step on the ice!", "Here you are!", "Save the Earth!", "Magnet on! Magnet off!"],
+    materials: { ko:"겨울옷 카드(장갑 · 목도리 · 털모자 · 코트), 허스키 머리띠, 문장 카드와 보드, 선물 카드, 산타 전화 소품, 하늘색 얼음 매트(유아 수), 이글루 블록, 루돌프 · 산타 썰매 · 크리스마스트리 · 이누이트 친구 등신대, 끄는 썰매, 북극곰 의상(강사용), 자석 세트(N · S 표시)", en:"Winter-clothes cards (gloves, scarf, hat, coat), husky headbands, word cards & board, present cards, Santa phone prop, light-blue ice mats (one per child), igloo blocks, reindeer, Santa's sleigh, Christmas tree & Inuit friend standees, pull sleds, polar bear costume (teacher), magnet set (N/S)" },
     steps: [
-      { t:'Pack for Alaska', min:4, ko:'"It\'s cold! What do we need?" 겨울옷 카드를 골라 가방에 담는다.', en:'"It\'s cold! What do we need?" Pick winter-clothes cards and pack the suitcase.' },
-      { t:'Aurora Color Adventure', min:5, ko:'오로라 색이 바뀔 때마다 "Green! Blue! Purple!" 외치며 색 천을 흔든다.', en:'Shout "Green! Blue! Purple!" and wave fabric as the aurora changes color.' },
-      { t:'North Pole & South Pole', min:6, ko:'자석을 붙이고 밀어내며 "Push or pull?" 소그룹 탐색.', en:'Small-group magnet exploration: "Push or pull?"' },
-      { t:'Dog Sled Race', min:5, ko:'"Ready, set, go! Let\'s go dog sledding!" 썰매를 끌며 눈밭 달리기.', en:'"Ready, set, go! Let\'s go dog sledding!" Pull the sled across the snow.' },
-      { t:'Special Delivery!', min:5, ko:'썰매에 선물을 싣고 목적지까지 배달 → "We did it!" 단체 사진.', en:'Load presents on the sled and deliver them → "We did it!" group photo.' }
-    ]
+      { t:"Hello & Move Your Body", min:2, ko:"머리 · 코 · 배 · 무릎 · 발에 차례로 인사하고, 노래에 맞춰 왼쪽 · 오른쪽으로 움직이다 \"Now stop!\"에 멈춘다. (♪ Move Your Body To The Right)", en:"Say hello to your head, nose, belly, knees and feet, then move left and right and freeze on \"Now stop!\" (♪ Move Your Body To The Right)" },
+      { t:"One Season? Winter!", min:4, ko:"\"Four seasons!\" \"No, only one season!\" 하고 다투는 두 친구 상황극 → 계절 노래 → \"Winter, winter, winter… Alaska!\" 추워하며 겨울옷을 입고 이누이트 친구와 허스키를 만난다. (♪ 4 Seasons And Winter · It's Winter · Put On Your Jacket Hurry Up!)", en:"Two friends argue: \"Four seasons!\" \"No, only one season!\" → sing the seasons song → \"Winter, winter, winter… Alaska!\" Shiver, put on winter clothes, and meet an Inuit friend and a husky. (♪ 4 Seasons And Winter · It's Winter · Put On Your Jacket Hurry Up!)" },
+      { t:"North Wind, South Wind", min:3, ko:"\"Do penguins live here?\" \"No! Penguins live in the south!\" \"North!\"에는 북극곰이 되어 덜덜 떨고, \"South!\"에는 펭귄이 된다. 북쪽과 남쪽을 점점 빠르게 바꿔 부른다. (♪ The Strong North Wind)", en:"\"Do penguins live here?\" \"No! Penguins live in the south!\" On \"North!\" be a shivering polar bear; on \"South!\" be a penguin. Switch faster and faster. (♪ The Strong North Wind)" },
+      { t:"What Do You Want for Christmas?", min:4, ko:"문장 카드를 순서대로 붙여 \"I want to get a ___.\"를 만든다. 두 팀이 선물 카드를 양쪽에서 살살 당겨 열고 \"Snowboard! Baseball glove! Bicycle!\"을 말한 뒤 챈트를 한다. (♪ What Do You Want For Christmas)", en:"Put the word cards in order to make \"I want to get a ___.\" Two teams gently pull a present card open, say \"Snowboard! Baseball glove! Bicycle!\" and do the chant. (♪ What Do You Want For Christmas)" },
+      { t:"Message from Santa", min:2, ko:"산타에게 전화가 온다. \"You better watch out! Better not cry! Better not fight!\" 약속하고 노래에 맞춰 춤춘다. (♪ Message From Santa · Santa Is Coming To Town)", en:"Santa calls: \"You better watch out! Better not cry! Better not fight!\" Make a promise and dance. (♪ Message From Santa · Santa Is Coming To Town)" },
+      { t:"Rescue Rudolph! Ice Bridge", min:3, ko:"\"Oh no! The ice is melting!\" 얼음이 녹아 산타와 루돌프가 갇혔다. 얼음 블록을 한 개씩 들고 가 바닥에 이어 놓아 다리를 만들고, 밟고 건너가 구출한다. (♪ Rudolph Was In Trouble)", en:"\"Oh no! The ice is melting!\" Santa and Rudolph are stuck. Each child lays an ice block to build a bridge, then steps across to rescue them. (♪ Rudolph Was In Trouble)" },
+      { t:"ICE Game", min:3, ko:"음악이 나오면 얼음 사이를 걷고, 멈추면 \"Step on the ice!\" 얼음 위에 선다. 얼음을 한두 개씩 빼며 반복하고, 끝까지 남은 친구가 썰매를 이끈다. (♪ ICE Game)", en:"Walk around while the music plays; when it stops, \"Step on the ice!\" Take away one or two blocks each round. The last one standing leads the sled. (♪ ICE Game)" },
+      { t:"Build an Igloo for the Inuit", min:2, ko:"둥글게 서서 \"Here you are! This is a present for you!\" 하며 얼음 블록을 옆으로 전달하고, 모은 블록으로 이누이트 친구에게 이글루를 지어 준다. \"Save the Earth!\"로 지구를 지키자고 약속한다. (♪ BGM Pass Feliz Navidad)", en:"Stand in a circle and pass the ice blocks: \"Here you are! This is a present for you!\" Build an igloo for our Inuit friend, then promise to \"Save the Earth!\" (♪ BGM Pass Feliz Navidad)" },
+      { t:"Magnet Body", min:2, ko:"같은 극은 밀고 다른 극은 붙는다. \"Don't fight! Stick together!\" 손 · 팔꿈치 · 무릎 · 발을 짝과 붙였다 떼며 \"Magnet on! Magnet off!\"로 마무리한다. (♪ Magnet Body)", en:"Same poles push, different poles stick. \"Don't fight! Stick together!\" Join and release hands, elbows, knees and feet with a partner: \"Magnet on! Magnet off!\" (♪ Magnet Body)" }
+    ],
+    notes: {
+      ko:["얼음 블록은 미끄럽지 않은 것을 쓰고, 한 방향으로 간격을 두고 건너요.", "선물 카드는 세게 잡아당기지 않고 \"Three, two, one!\"에 맞춰 살살 열어요.", "ICE Game에서 자리를 잃은 친구는 옆에서 응원하다가 이글루 짓기에 다시 함께해요.", "이글루는 이누이트가 사냥이나 여행 때 지은 눈집이에요. 지금은 대부분 일반 주택에 산다고 짧게 알려 줘요."],
+      en:["Use non-slip ice blocks and cross in one direction with space between children.", "Open the present cards gently on \"Three, two, one!\"", "Children who lose their spot in ICE Game cheer, then rejoin for the igloo.", "Igloos are snow shelters Inuit people built for hunting and travel; briefly explain that most live in ordinary houses today."]
+    }
   },
   'hollywood': {
     topic: { ko:'토네이도 타고 영화 촬영장으로!', en:'Tornado to the Movie Set Adventure' },
@@ -1349,15 +1365,166 @@ const SETUP = {
  },
  "minnesota": {
   "bannersText": {
-   "ko": "미네소타 숲, 호수, 야생동물 배경",
-   "en": "Minnesota forest, lake and wildlife backdrops"
-  }
+   "ko": "호수 · 숲 · 사계절 호수 현수막 3장, 나무꾼 잭 · 지프차 · 카누 등신대",
+   "en": "3 banners (lakes, forest, four-season lake) and lumberjack, jeep & canoe standees"
+  },
+  "banners": [
+   {
+    "f": "b01.jpg",
+    "ko": "10,000 Lakes 호수 현수막",
+    "en": "10,000 Lakes banner"
+   },
+   {
+    "f": "b02.jpg",
+    "ko": "Minnesota Forest 숲 현수막",
+    "en": "Minnesota Forest banner"
+   },
+   {
+    "f": "b03.jpg",
+    "ko": "사계절 호수 현수막",
+    "en": "Four-season lake banner"
+   },
+   {
+    "f": "b04.jpg",
+    "ko": "나무꾼 잭 등신대",
+    "en": "Lumberjack Jack standee"
+   },
+   {
+    "f": "b05.jpg",
+    "ko": "지프차 등신대",
+    "en": "Jeep standee"
+   },
+   {
+    "f": "b06.jpg",
+    "ko": "카누 · 카약 등신대",
+    "en": "Canoe & kayak standee"
+   }
+  ],
+  "layout": {
+   "ko": "바닥을 사계절 네 구역으로 나눠요 / 봄: Kayaking / 여름: Water skiing / 가을: Rowing / 겨울: Ice fishing · Ice hockey",
+   "en": "Divide the floor into four season zones / Spring: kayaking / Summer: water skiing / Fall: rowing / Winter: ice fishing & ice hockey"
+  },
+  "steps": [
+   [
+    "p01.jpg",
+    "p02.jpg"
+   ],
+   [
+    "p03.jpg",
+    "p04.jpg",
+    "p05.jpg",
+    "p06.jpg",
+    "p07.jpg",
+    "p08.jpg",
+    "p09.jpg"
+   ],
+   [
+    "p10.jpg",
+    "p11.jpg"
+   ],
+   [
+    "p12.jpg",
+    "p13.jpg",
+    "p14.jpg",
+    "p15.jpg",
+    "p16.jpg",
+    "p17.jpg",
+    "p18.jpg"
+   ],
+   [
+    "p08.jpg",
+    "p19.jpg",
+    "p22.jpg",
+    "p23.jpg"
+   ],
+   [
+    "p09.jpg",
+    "p20.jpg",
+    "p21.jpg"
+   ],
+   [
+    "p01.jpg",
+    "p24.jpg"
+   ]
+  ]
  },
  "alaska": {
   "bannersText": {
-   "ko": "알래스카 오로라, 설원, 이글루, 썰매개 마을 배경",
-   "en": "Alaska aurora, snowfield, igloo and sled-dog village backdrops"
-  }
+   "ko": "정면 이글루 · 왼쪽 얼음 절벽 · 오른쪽 오로라 바다 벽 현수막, 바닷물 바닥 매트, 도시 현수막, 입구 세로 현수막",
+   "en": "Front igloo, left ice cliff and right aurora sea wall banners; ocean floor mat; city banner; entrance door banner"
+  },
+  "banners": [
+   {
+    "f": "b03.jpg",
+    "ko": "교실 세팅 완성 예시",
+    "en": "Finished classroom example"
+   },
+   {
+    "f": "b04.jpg",
+    "ko": "정면 벽: 이글루",
+    "en": "Front wall: igloo"
+   },
+   {
+    "f": "b05.jpg",
+    "ko": "왼쪽 벽: 얼음 절벽",
+    "en": "Left wall: ice cliff"
+   },
+   {
+    "f": "b06.jpg",
+    "ko": "오른쪽 벽: 오로라 바다",
+    "en": "Right wall: aurora sea"
+   },
+   {
+    "f": "b01.jpg",
+    "ko": "Welcome to Alaska 도시 현수막",
+    "en": "Welcome to Alaska city banner"
+   },
+   {
+    "f": "b02.jpg",
+    "ko": "교실 입구 세로 현수막",
+    "en": "Classroom entrance door banner"
+   }
+  ],
+  "layout": {
+   "ko": "정면: 이글루 현수막, 양옆에 이글루 블록 판과 이누이트 친구 등신대 / 왼쪽: 얼음 절벽 현수막, 크리스마스트리와 루돌프 / 오른쪽: 오로라 바다 현수막, 루돌프와 산타 썰매 / 가운데 바닥: 하늘색 얼음 매트를 띄엄띄엄 놓기 / 앞쪽 바닥: 바닷물 매트",
+   "en": "Front: igloo banner with igloo-block boards and the Inuit friend standee / Left: ice cliff banner, Christmas tree and reindeer / Right: aurora sea banner, reindeer and Santa's sleigh / Center floor: light-blue ice mats with gaps between them / Front floor: ocean mat"
+  },
+  "steps": [
+   [],
+   [
+    "p01.jpg",
+    "p02.jpg",
+    "p03.jpg",
+    "p04.jpg",
+    "p05.jpg",
+    "p14.jpg"
+   ],
+   [],
+   [
+    "p06.jpg",
+    "p16.jpg"
+   ],
+   [
+    "p07.jpg",
+    "p18.jpg"
+   ],
+   [
+    "p15.jpg",
+    "p17.jpg"
+   ],
+   [
+    "p08.jpg"
+   ],
+   [
+    "p09.jpg"
+   ],
+   [
+    "p10.jpg",
+    "p11.jpg",
+    "p12.jpg",
+    "p13.jpg"
+   ]
+  ]
  },
  "hollywood": {
   "bannersText": {
