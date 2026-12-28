@@ -8,7 +8,7 @@
   "tracks": [
     {
       "id": 1,
-      "title": "미네소타_00_BGM Opening",
+      "title": "BGM Opening",
       "artist": "",
       "duration": "0:32",
       "file": "MINNESOTA/미네소타_00_BGM Opening.mp3",
@@ -16,7 +16,7 @@
     },
     {
       "id": 2,
-      "title": "미네소타_01_Lumber Jack Comming With The Car Sound",
+      "title": "Lumberjack Coming with the Car",
       "artist": "",
       "duration": "0:15",
       "file": "MINNESOTA/미네소타_01_Lumber Jack Comming with The car sound.mp3",
@@ -24,7 +24,7 @@
     },
     {
       "id": 3,
-      "title": "미네소타_02_Lumber Jack Acting With Chop Chop An Ax",
+      "title": "Lumberjack Chop Chop",
       "artist": "",
       "duration": "1:23",
       "file": "MINNESOTA/미네소타_02_Lumber Jack Acting with chop chop An Ax.mp3",
@@ -32,7 +32,7 @@
     },
     {
       "id": 4,
-      "title": "미네소타_03_The Echo Song",
+      "title": "The Echo Song",
       "artist": "",
       "duration": "1:45",
       "file": "MINNESOTA/미네소타_03_The echo song.mp3",
@@ -40,7 +40,7 @@
     },
     {
       "id": 5,
-      "title": "미네소타_04_Beaver Action",
+      "title": "Beaver Action",
       "artist": "",
       "duration": "1:21",
       "file": "MINNESOTA/미네소타_04_Beaver Action .mp3",
@@ -48,7 +48,7 @@
     },
     {
       "id": 6,
-      "title": "미네소타_04_Beaver Action AR",
+      "title": "Beaver Action (AR)",
       "artist": "",
       "duration": "1:21",
       "file": "MINNESOTA/미네소타_04_Beaver Action AR.mp3",
@@ -56,7 +56,7 @@
     },
     {
       "id": 7,
-      "title": "미네소타_04_Beaver Action MR",
+      "title": "Beaver Action (MR)",
       "artist": "",
       "duration": "1:24",
       "file": "MINNESOTA/미네소타_04_Beaver Action MR.mp3",
@@ -64,7 +64,7 @@
     },
     {
       "id": 8,
-      "title": "미네소타_05_Row Your Boat Faster",
+      "title": "Row Your Boat Faster",
       "artist": "",
       "duration": "1:29",
       "file": "MINNESOTA/미네소타_05_Row your boat faster.mp3",
@@ -72,7 +72,7 @@
     },
     {
       "id": 9,
-      "title": "미네소타_06_Loon Sound",
+      "title": "Loon Sound",
       "artist": "",
       "duration": "0:24",
       "file": "MINNESOTA/미네소타_06_Loon sound.mp3",
@@ -80,7 +80,7 @@
     },
     {
       "id": 10,
-      "title": "미네소타_07_Fishing Song",
+      "title": "Fishing Song",
       "artist": "",
       "duration": "3:20",
       "file": "MINNESOTA/미네소타_07_Fishing song.mp3",
@@ -88,7 +88,7 @@
     },
     {
       "id": 11,
-      "title": "미네소타_08_Ice Hockey Mission_1minite",
+      "title": "Ice Hockey Mission 1 Minute",
       "artist": "",
       "duration": "1:06",
       "file": "MINNESOTA/미네소타_08_Ice Hockey Mission_1minite.mp3",
@@ -96,7 +96,7 @@
     },
     {
       "id": 12,
-      "title": "미네소타_09_Review BGM Start Sound",
+      "title": "Review BGM Start Sound",
       "artist": "",
       "duration": "0:03",
       "file": "MINNESOTA/미네소타_09_Review BGM Start Sound.mp3",
@@ -104,7 +104,7 @@
     },
     {
       "id": 13,
-      "title": "미네소타_Four Seasons (Hiphop)",
+      "title": "Four Seasons (Hip-hop)",
       "artist": "",
       "duration": "1:22",
       "file": "MINNESOTA/미네소타_Four seasons (hiphop).mp3",
